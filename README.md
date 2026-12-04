@@ -1,87 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="510" viewBox="0 0 900 510" role="img" aria-label="System Analyst. Requirements, specifications, integrations, data, AI." xmlns:c2pa="http://c2pa.org/manifest">
+  <title>System Analyst — Requirements → Specifications · Integrations · Data · AI</title>
+  <defs>
+    <linearGradient id="g" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0" stop-color="#F08A5D"/>
+      <stop offset="0.55" stop-color="#E57240"/>
+      <stop offset="1" stop-color="#C9582B"/>
+    </linearGradient>
+    <clipPath id="frame"><rect width="900" height="510" rx="16"/></clipPath>
+    <clipPath id="head"><rect y="36" width="900" height="114"/></clipPath>
+  </defs>
+  <style>
+    text { font-family: 'JetBrains Mono','SF Mono',Consolas,'DejaVu Sans Mono',monospace; }
+    .h { font-size: 38px; font-weight: 700; fill: #fff; }
+    .sub { font-size: 13px; fill: #fff; opacity: .92; }
+    .lbl { font-size: 11px; font-weight: 700; letter-spacing: 2px; fill: #E57240; }
+    .d { font-size: 11.5px; fill: #9A918A; }
+    .t { font-size: 12.5px; fill: #EDE6E0; }
+    .pill { font-size: 12px; fill: #EDE6E0; }
+    .card { fill: #211E1B; stroke: #302B27; }
+    .in { opacity: 0; animation: up .7s ease-out forwards; }
+    @keyframes up { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+    .w1 { animation: slide 14s linear infinite; }
+    .w2 { animation: slide 22s linear infinite reverse; }
+    @keyframes slide { from { transform: translateX(0); } to { transform: translateX(-450px); } }
+  </style>
 
-<div align="center">
+  <g clip-path="url(#frame)">
+    <rect width="900" height="510" fill="#1A1715"/>
+    <rect width="900" height="36" fill="#211E1B"/>
+    <circle cx="22" cy="18" r="5" fill="#E57240"/>
+    <circle cx="40" cy="18" r="5" fill="#4A423C"/>
+    <circle cx="58" cy="18" r="5" fill="#4A423C"/>
+    <rect x="300" y="8" width="300" height="20" rx="10" fill="#1A1715"/>
+    <text x="450" y="22" text-anchor="middle" class="d">ordnung / system-analyst</text>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:E57240,100:9C5035&height=125&section=header&text=System%20Analyst&fontSize=34&fontColor=ffffff&animation=fadeIn&fontAlignY=40&desc=Requirements%20%E2%86%92%20Specifications%20%C2%B7%20Integrations%20%C2%B7%20Data%20%C2%B7%20AI&descSize=13&descAlignY=64" width="100%" alt="System Analyst">
+    <rect y="36" width="900" height="114" fill="url(#g)"/>
+    <g clip-path="url(#head)">
+      <path class="w2" d="M0 128 q112 -26 225 0 t225 0 t225 0 t225 0 t225 0 t225 0 t225 0 t225 0 V150 H0Z" fill="#fff" opacity=".14"/>
+      <path class="w1" d="M0 136 q112 -22 225 0 t225 0 t225 0 t225 0 t225 0 t225 0 t225 0 t225 0 V150 H0Z" fill="#1A1715"/>
+    </g>
+    <text x="32" y="86" class="h">System Analyst</text>
+    <text x="32" y="112" class="sub">Requirements → Specifications · Integrations · Data · AI</text>
 
-<p>
-  <a href="https://www.linkedin.com/in/ordnung"><img src="https://img.shields.io/badge/LinkedIn-ordnung-E57240?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <img src="https://img.shields.io/badge/RU-native-292524?style=flat-square" alt="Russian">
-  <img src="https://img.shields.io/badge/EN-working-292524?style=flat-square" alt="English">
-</p>
+    <a href="https://www.linkedin.com/in/ordnung">
+      <rect x="690" y="62" width="178" height="34" rx="17" fill="#1A1715"/>
+      <text x="779" y="84" text-anchor="middle" class="pill" fill="#fff" style="fill:#fff;font-weight:700">in  LinkedIn · ordnung</text>
+    </a>
+    <text x="868" y="118" text-anchor="end" class="sub">RU native · EN working</text>
 
-</div>
+    <g class="in" style="animation-delay:.1s">
+      <rect class="card" x="30" y="164" width="418" height="108" rx="12"/>
+      <text x="48" y="190" class="lbl">ANALYSIS</text>
+      <text x="48" y="210" class="d">Requirements, acceptance criteria, traceability</text>
+      <text x="48" y="236" class="t">System Analysis · Requirements · UML · BPMN</text>
+      <text x="48" y="256" class="t">Figma</text>
+    </g>
+    <g class="in" style="animation-delay:.25s">
+      <rect class="card" x="452" y="164" width="418" height="108" rx="12"/>
+      <text x="470" y="190" class="lbl">INTEGRATIONS</text>
+      <text x="470" y="210" class="d">Contracts, formats, error and retry scenarios</text>
+      <text x="470" y="236" class="t">REST · SOAP · Swagger · Postman</text>
+      <text x="470" y="256" class="t">RabbitMQ · Kafka</text>
+    </g>
+    <g class="in" style="animation-delay:.4s">
+      <rect class="card" x="30" y="282" width="418" height="108" rx="12"/>
+      <text x="48" y="308" class="lbl">DATA</text>
+      <text x="48" y="328" class="d">Stored procedures, query tuning, ETL, dashboards</text>
+      <text x="48" y="354" class="t">SQL · T-SQL · MS SQL · PostgreSQL · Python</text>
+      <text x="48" y="374" class="t">ETL · Tableau · Power BI · Grafana</text>
+    </g>
+    <g class="in" style="animation-delay:.55s">
+      <rect class="card" x="452" y="282" width="418" height="108" rx="12"/>
+      <text x="470" y="308" class="lbl">AI</text>
+      <text x="470" y="328" class="d">Agents, LLM workflows, automation</text>
+      <text x="470" y="354" class="t">AI Agents · Prompt Engineering · RAG · MCP</text>
+      <text x="470" y="374" class="t">OpenCode · n8n</text>
+    </g>
 
-## What I do
-- **Analysis & specifications.** Requirements elicitation, stakeholder communication, acceptance criteria, traceability, technical specifications, BPMN/UML models and data schemas.
-- **Integrations.** Synchronous and asynchronous interfaces, API contracts, data exchange formats, error handling and retry scenarios.
-- **Data.** Stored procedures, query analysis and optimisation, ETL pipelines, dashboards and exploratory analysis.
-- **AI & automation.** AI agents, LLM workflows, prompt engineering and automation of routine operations.
-
-## How I work
-- **Problem first.** Start with the problem, not the proposed solution.
-- **Testable specs.** Requirements must be clear, unambiguous and verifiable.
-- **Failure paths.** Cover edge cases and failures, not just the happy path.
-- **Living docs.** Keep documentation concise, current and useful.
-
-## Stack
-<table>
-  <tr>
-    <td><b>Analysis</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/System_Analysis-E57240?style=flat-square" alt="System Analysis">
-      <img src="https://img.shields.io/badge/Requirements-292524?style=flat-square" alt="Requirements">
-      <img src="https://img.shields.io/badge/UML-292524?style=flat-square" alt="UML">
-      <img src="https://img.shields.io/badge/BPMN-292524?style=flat-square" alt="BPMN">
-      <img src="https://img.shields.io/badge/Figma-292524?style=flat-square&logo=figma&logoColor=white" alt="Figma">
-    </td>
-  </tr>
-  <tr>
-    <td><b>Integrations</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/REST-E57240?style=flat-square" alt="REST">
-      <img src="https://img.shields.io/badge/SOAP-292524?style=flat-square" alt="SOAP">
-      <img src="https://img.shields.io/badge/Swagger-292524?style=flat-square&logo=swagger&logoColor=white" alt="Swagger">
-      <img src="https://img.shields.io/badge/RabbitMQ-292524?style=flat-square&logo=rabbitmq&logoColor=white" alt="RabbitMQ">
-      <img src="https://img.shields.io/badge/Kafka-292524?style=flat-square&logo=apachekafka&logoColor=white" alt="Kafka">
-      <img src="https://img.shields.io/badge/Postman-292524?style=flat-square&logo=postman&logoColor=white" alt="Postman">
-    </td>
-  </tr>
-  <tr>
-    <td><b>Data</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/SQL-E57240?style=flat-square" alt="SQL">
-      <img src="https://img.shields.io/badge/T--SQL-292524?style=flat-square&logo=microsoftsqlserver&logoColor=white" alt="T-SQL">
-      <img src="https://img.shields.io/badge/MS_SQL-292524?style=flat-square&logo=microsoftsqlserver&logoColor=white" alt="MS SQL">
-      <img src="https://img.shields.io/badge/PostgreSQL-292524?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL">
-      <img src="https://img.shields.io/badge/ETL-292524?style=flat-square" alt="ETL">
-      <img src="https://img.shields.io/badge/Python-292524?style=flat-square&logo=python&logoColor=white" alt="Python">
-      <img src="https://img.shields.io/badge/Tableau-292524?style=flat-square&logo=tableau&logoColor=white" alt="Tableau">
-      <img src="https://img.shields.io/badge/Power_BI-292524?style=flat-square&logo=powerbi&logoColor=white" alt="Power BI">
-      <img src="https://img.shields.io/badge/Grafana-292524?style=flat-square&logo=grafana&logoColor=white" alt="Grafana">
-    </td>
-  </tr>
-  <tr>
-    <td><b>AI</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/AI_Agents-E57240?style=flat-square" alt="AI Agents">
-      <img src="https://img.shields.io/badge/Prompt_Engineering-292524?style=flat-square" alt="Prompt Engineering">
-      <img src="https://img.shields.io/badge/RAG-292524?style=flat-square" alt="RAG">
-      <img src="https://img.shields.io/badge/MCP-292524?style=flat-square" alt="MCP">
-      <img src="https://img.shields.io/badge/OpenCode-292524?style=flat-square" alt="OpenCode">
-      <img src="https://img.shields.io/badge/n8n-292524?style=flat-square&logo=n8n&logoColor=white" alt="n8n">
-    </td>
-  </tr>
-  <tr>
-    <td><b>Tools</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/Git-E57240?style=flat-square&logo=git&logoColor=white" alt="Git">
-      <img src="https://img.shields.io/badge/Docker-292524?style=flat-square&logo=docker&logoColor=white" alt="Docker">
-      <img src="https://img.shields.io/badge/Jira-292524?style=flat-square&logo=jira&logoColor=white" alt="Jira">
-      <img src="https://img.shields.io/badge/Confluence-292524?style=flat-square&logo=confluence&logoColor=white" alt="Confluence">
-    </td>
-  </tr>
-</table>
-
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:9C5035,100:E57240&height=65&section=footer" width="100%" alt="Footer">
-</div>
+    <g class="in" style="animation-delay:.7s">
+      <text x="32" y="418" class="lbl">HOW I WORK</text>
+      <rect x="30" y="428" width="140" height="28" rx="14" fill="none" stroke="#E57240"/>
+      <text x="100" y="446" text-anchor="middle" class="pill">Problem first</text>
+      <rect x="180" y="428" width="150" height="28" rx="14" fill="none" stroke="#E57240"/>
+      <text x="255" y="446" text-anchor="middle" class="pill">Testable specs</text>
+      <rect x="340" y="428" width="140" height="28" rx="14" fill="none" stroke="#E57240"/>
+      <text x="410" y="446" text-anchor="middle" class="pill">Failure paths</text>
+      <rect x="490" y="428" width="130" height="28" rx="14" fill="none" stroke="#E57240"/>
+      <text x="555" y="446" text-anchor="middle" class="pill">Living docs</text>
+      <text x="868" y="418" text-anchor="end" class="lbl">TOOLS</text>
+      <text x="868" y="446" text-anchor="end" class="t">Git · Docker · Jira · Confluence</text>
+    </g>
+    <rect y="494" width="900" height="16" fill="url(#g)"/>
+  </g>
+  <rect width="900" height="510" rx="16" fill="none" stroke="#302B27"/>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTplMGM2MWFkOS1iN2MyLTQ2ZmUtYjQyMi1hMDJkODc2OGEzMzQAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaBi8o28FJsyXF2B0pp9ZCSgAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDo2NThjMjU4Yy0xOTQyLTQzZGUtYTFmMC01Y2ZmZjYyMmYzMWZscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoA6KDVZ7WJR6BVxkDgDsqWQAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggT8z32zE2zPcfZx/yqrQW+VoxUMGFIJG8eKpOSr0wkjykZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaORoy4UsRW0YME5oSGJP9IsAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIACoff0zvkgMlMguHbF3ThfS/klUCmQqofRU2yeEzJR0ZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GRaGZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOmUwYzYxYWQ5LWI3YzItNDZmZS1iNDIyLWEwMmQ4NzY4YTMzNC9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOmQ1Y2ZjMTEyLWIwZWQtNDgzZC04NmUyLTk2NDFhZjJkZGEyZHJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCBPzPfbMTbM9x9nH/KqtBb5WjFQwYUgkbx4qk5KvTCSPKJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggZ9eNMyglE+C0IKO0gEeedF4M0oDk+r1mFso/gQzmE7iiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggmCDR0CkQwR1gUVAKOd+fSJ2Df0OI2G4HgaL9CAck3ZR0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQElUjocTJILSiZRk0mljgi9kcnQuxegfDIjWnqrKU9q4MMxWdy3/VATbwmXe10KeclIRiOatgG1Eg4gykr9JNvg=</c2pa:manifest></metadata></svg>
