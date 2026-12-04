@@ -1,9 +1,52 @@
-<img src="https://capsule-render.vercel.app/api?type=rect&color=E57240&height=75&section=header&text=System+Analyst&fontSize=30&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Requirements+%E2%86%92+Specifications+%C2%B7+Integrations+%C2%B7+Data+%C2%B7+AI&descSize=13&descAlignY=68" width="100%" alt="System Analyst">
+<div align="center">
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/ordnung"><img src="https://img.shields.io/badge/LinkedIn-ordnung-E57240?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <img src="https://img.shields.io/badge/Languages-RU_native_%C2%B7_EN_working-252525?style=flat-square" alt="Languages">
-</p>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=E57240&height=180&section=header&text=System%20Analyst&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=40&desc=Requirements%20%E2%86%92%20Specifications%20%C2%B7%20Integrations%20%C2%B7%20Data%20%C2%B7%20AI&descSize=14&descAlignY=63" width="100%" alt="System Analyst" />
+
+<br/>
+
+**Turning messy requirements into clear specs, reliable integrations and useful data.**
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-ordnung-E57240?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ordnung)
+![RU](https://img.shields.io/badge/RU-native-57606a?style=for-the-badge)
+![EN](https://img.shields.io/badge/EN-working-57606a?style=for-the-badge)
+
+</div>
+
+---
+
+<div align="center">
+
+### 🧭 Focus
+
+![Requirements](https://img.shields.io/badge/Requirements-E57240?style=flat-square)
+![Specifications](https://img.shields.io/badge/Specifications-E57240?style=flat-square)
+![Integrations](https://img.shields.io/badge/Integrations-E57240?style=flat-square)
+![Data](https://img.shields.io/badge/Data-E57240?style=flat-square)
+![AI](https://img.shields.io/badge/AI-E57240?style=flat-square)
+
+</div>
+
+---
+
+<div align="center">
+
+### 🛠 Toolkit
+
+![Jira](https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white)
+![Confluence](https://img.shields.io/badge/Confluence-172B4D?style=flat-square&logo=confluence&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-57606a?style=flat-square&logo=postgresql&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
+![REST](https://img.shields.io/badge/REST%20API-57606a?style=flat-square&logo=swagger&logoColor=white)
+![UML](https://img.shields.io/badge/UML%20%2F%20BPMN-57606a?style=flat-square&logo=diagramsdotnet&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+
+</div>
+
+---
+
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=E57240&height=90&section=footer" width="100%" alt="footer"/>
+</div>
 
 ### What I do
 
