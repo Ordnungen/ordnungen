@@ -1,5 +1,5 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/ordnung">
-    <img src="https://raw.githubusercontent.com/Ordnungen/Ordnungen/main/profile.svg?v=3" width="100%" alt="System Analyst. From request to working system: requirements, specification (REST, SOAP, Swagger), integration (RabbitMQ, Kafka), data and AI. Stack: SQL, T-SQL, MS SQL, PostgreSQL, ETL, Tableau, Power BI, Grafana, AI agents, prompting, RAG, MCP, n8n, Python, OpenCode, Git, Docker, Jira, Confluence, Postman, Figma." />
+    <img src="https://raw.githubusercontent.com/Ordnungen/Ordnungen/main/profile.svg?v=6" width="100%" alt="System Analyst. Requirements, specifications, integrations, data, AI. Stack: System Analysis, Requirements Analysis, UML, BPMN, REST, SOAP, Swagger, RabbitMQ, Kafka, SQL, T-SQL, MS SQL, PostgreSQL, ETL, Python, Tableau, Power BI, Grafana, Prompt Engineering, AI Agents, RAG, MCP, n8n, OpenCode, Git, Docker, Jira, Confluence, Postman, Figma." />
   </a>
 </p>
