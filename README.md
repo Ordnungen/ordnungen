@@ -8,8 +8,6 @@
   <img src="https://img.shields.io/badge/Languages-RU_native_·_EN_working-252525?style=flat-square" alt="Languages">
 </p>
 
-I work between business and development: I turn vague requests into clear specifications, describe how systems talk to each other, and make sure the team builds exactly what was agreed.
-
 ## What I do
 
 - **Requirements.** Elicitation, analysis and agreement with stakeholders; functional and non-functional requirements, acceptance criteria, traceability.
