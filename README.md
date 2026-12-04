@@ -12,21 +12,18 @@
 </div>
 
 ## What I do
-
 - **Analysis & specifications.** Requirements elicitation, stakeholder communication, acceptance criteria, traceability, technical specifications, BPMN/UML models and data schemas.
 - **Integrations.** Synchronous and asynchronous interfaces, API contracts, data exchange formats, error handling and retry scenarios.
 - **Data.** Stored procedures, query analysis and optimisation, ETL pipelines, dashboards and exploratory analysis.
 - **AI & automation.** AI agents, LLM workflows, prompt engineering and automation of routine operations.
 
 ## How I work
-
 - **Problem first.** Start with the problem, not the proposed solution.
 - **Testable specs.** Requirements must be clear, unambiguous and verifiable.
 - **Failure paths.** Cover edge cases and failures, not just the happy path.
 - **Living docs.** Keep documentation concise, current and useful.
 
 ## Stack
-
 <table>
   <tr>
     <td><b>Analysis</b></td>
