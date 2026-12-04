@@ -8,13 +8,15 @@
   <img src="https://img.shields.io/badge/Languages-RU_native_·_EN_working-252525?style=flat-square" alt="Languages">
 </p>
 
+I work between business and development: I turn vague requests into clear specifications, describe how systems talk to each other, and make sure the team builds exactly what was agreed.
+
 ## What I do
 
 - **Requirements.** Elicitation, analysis and agreement with stakeholders; functional and non-functional requirements, acceptance criteria, traceability.
-- **Integrations.** REST and SOAP interfaces, OpenAPI contracts, data exchange formats, error handling and retry scenarios.
+- **Integrations.** REST and SOAP interfaces, Swagger/OpenAPI contracts, asynchronous exchange via RabbitMQ and Kafka, error handling and retry scenarios.
 - **Specifications.** Technical specs for developers, BPMN and UML models, data schemas, user guides.
-- **Data.** SQL and stored procedures (T-SQL, PL/pgSQL), query tracing and optimisation, ETL, exploratory analysis.
-- **AI and automation.** LLM integration, prompt engineering, automation of routine operations.
+- **Data.** SQL and stored procedures (T-SQL, PostgreSQL), query tracing and optimisation, ETL, dashboards in Tableau, Power BI and Grafana.
+- **AI and automation.** AI agents, RAG, MCP, prompt engineering, workflow automation in n8n.
 
 ## How I work
 
@@ -25,21 +27,33 @@
 
 ## Stack
 
-![BPMN](https://img.shields.io/badge/MODEL-BPMN-252525?style=flat-square&labelColor=E57240)
+![System Analysis](https://img.shields.io/badge/ANALYSIS-System_Analysis-252525?style=flat-square&labelColor=E57240)
+![Requirements](https://img.shields.io/badge/ANALYSIS-Requirements-252525?style=flat-square&labelColor=E57240)
 ![UML](https://img.shields.io/badge/MODEL-UML-252525?style=flat-square&labelColor=E57240)
+![BPMN](https://img.shields.io/badge/MODEL-BPMN-252525?style=flat-square&labelColor=E57240)
 ![REST](https://img.shields.io/badge/API-REST-252525?style=flat-square&labelColor=E57240)
 ![SOAP](https://img.shields.io/badge/API-SOAP-252525?style=flat-square&labelColor=E57240)
-![OpenAPI](https://img.shields.io/badge/API-OpenAPI-252525?style=flat-square&labelColor=E57240&logo=openapiinitiative&logoColor=white)
+![SQL](https://img.shields.io/badge/DATA-SQL-252525?style=flat-square&labelColor=E57240)
 ![ETL](https://img.shields.io/badge/DATA-ETL-252525?style=flat-square&labelColor=E57240)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-252525?style=flat-square&logo=postgresql&logoColor=white)
+![Prompt Engineering](https://img.shields.io/badge/AI-Prompt_Engineering-252525?style=flat-square&labelColor=E57240)
+![AI Agents](https://img.shields.io/badge/AI-Agents-252525?style=flat-square&labelColor=E57240)
+![RAG](https://img.shields.io/badge/AI-RAG-252525?style=flat-square&labelColor=E57240)
+![MCP](https://img.shields.io/badge/AI-MCP-252525?style=flat-square&labelColor=E57240)
+![Swagger](https://img.shields.io/badge/Swagger-252525?style=flat-square&logo=swagger&logoColor=white)
+![RabbitMQ](https://img.shields.io/badge/RabbitMQ-252525?style=flat-square&logo=rabbitmq&logoColor=white)
+![Kafka](https://img.shields.io/badge/Kafka-252525?style=flat-square&logo=apachekafka&logoColor=white)
+![MS SQL](https://img.shields.io/badge/MS_SQL-252525?style=flat-square&logo=microsoftsqlserver&logoColor=white)
 ![T-SQL](https://img.shields.io/badge/T--SQL-252525?style=flat-square&logo=microsoftsqlserver&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-252525?style=flat-square&logo=postgresql&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-252525?style=flat-square&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-252525?style=flat-square&logo=typescript&logoColor=white)
-![Go](https://img.shields.io/badge/Go-252525?style=flat-square&logo=go&logoColor=white)
-![Java](https://img.shields.io/badge/Java-252525?style=flat-square&logo=openjdk&logoColor=white)
+![Tableau](https://img.shields.io/badge/Tableau-252525?style=flat-square&logo=tableau&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-252525?style=flat-square&logo=powerbi&logoColor=white)
+![Grafana](https://img.shields.io/badge/Grafana-252525?style=flat-square&logo=grafana&logoColor=white)
+![n8n](https://img.shields.io/badge/n8n-252525?style=flat-square&logo=n8n&logoColor=white)
+![OpenCode](https://img.shields.io/badge/OpenCode-252525?style=flat-square)
 ![Postman](https://img.shields.io/badge/Postman-252525?style=flat-square&logo=postman&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-252525?style=flat-square&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-252525?style=flat-square&logo=git&logoColor=white)
 ![Jira](https://img.shields.io/badge/Jira-252525?style=flat-square&logo=jira&logoColor=white)
 ![Confluence](https://img.shields.io/badge/Confluence-252525?style=flat-square&logo=confluence&logoColor=white)
-![Git](https://img.shields.io/badge/Git-252525?style=flat-square&logo=git&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-252525?style=flat-square&logo=docker&logoColor=white)
-![draw.io](https://img.shields.io/badge/draw.io-252525?style=flat-square&logo=diagramsdotnet&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-252525?style=flat-square&logo=figma&logoColor=white)
