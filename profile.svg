@@ -40,6 +40,8 @@
     .wrong { font-weight:400; }
     .fixed { fill:#E6DDD6; font-weight:400; }
     .fixed-output { fill:#A69C94; font-weight:400; }
+    .open-link text { fill:#E6DDD6; text-decoration:none; }
+    .open-link:hover text { fill:#E57240; }
     .caret { fill:#E57240; animation:blink 1.08s steps(1,end) infinite; }
     @keyframes blink { 50% { opacity:0; } }
   </style>
@@ -145,7 +147,11 @@
       <set attributeName="visibility" to="visible" begin="7.82s" fill="freeze"/>
       <text x="24" y="328"><tspan class="p">ordnung@analyst</tspan><tspan class="m">:~</tspan><tspan class="p">$</tspan></text>
     </g>
-    <g clip-path="url(#openClip)"><text x="172.77" y="328">open linkedin.com/in/ordnung</text></g>
+    <g clip-path="url(#openClip)">
+      <a class="open-link" href="https://www.linkedin.com/in/ordnung" target="_blank" aria-label="Open LinkedIn profile">
+        <text x="172.77" y="328">open linkedin.com/in/ordnung</text>
+      </a>
+    </g>
     <rect id="openCaret" class="caret typing-caret" x="172.77" y="315"
       width="1.7" height="15" rx="0.6" visibility="hidden">
       <set attributeName="visibility" to="visible" begin="7.82s" fill="freeze"/>
