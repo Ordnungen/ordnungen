@@ -1,5 +1,6 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/ordnung/ordnung/main/header.svg" width="700" alt="System Analyst" />
+  <a href="https://www.linkedin.com/in/ordnung"><img src="https://img.shields.io/badge/LinkedIn-ordnung-E57240?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <img src="https://img.shields.io/badge/Languages-RU_native_%C2%B7_EN_working-252525?style=flat-square" alt="Languages">
 </p>
 
 <p align="center">
