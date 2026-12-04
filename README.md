@@ -7,23 +7,31 @@
   <img src="https://img.shields.io/badge/Languages-RU_native_%C2%B7_EN_working-252525?style=flat-square" alt="Languages">
 </p>
 
+<img src="divider.svg" width="100%" height="2" alt="">
+
 I work between business and development: I turn vague requests into clear specifications, describe how systems talk to each other, and make sure the team builds exactly what was agreed.
 
-## What I do
+<img src="divider.svg" width="100%" height="2" alt="">
+
+### What I do
 
 - **Analysis and specifications.** Requirements elicitation and agreement with stakeholders, acceptance criteria, traceability. Technical specs for developers, BPMN and UML models, data schemas, user guides.
 - **Integrations.** Synchronous and asynchronous interfaces, API contracts, data exchange formats, error handling and retry scenarios.
 - **Data.** Stored procedures, query tracing and optimisation, ETL, dashboards and exploratory analysis.
 - **AI and automation.** AI agents and LLM-based workflows, prompt engineering, automation of routine operations.
 
-## How I work
+<img src="divider.svg" width="100%" height="2" alt="">
+
+### How I work
 
 - Start from the problem, not the solution.
 - Write requirements that can be tested.
 - Describe failure paths as carefully as the happy path.
 - Keep documentation short, current and useful to its reader.
 
-## Stack
+<img src="divider.svg" width="100%" height="2" alt="">
+
+### Stack
 
 <table>
   <tr>
@@ -83,4 +91,4 @@ I work between business and development: I turn vague requests into clear specif
   </tr>
 </table>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=E57240&height=3&section=footer" width="100%" alt="">
+<img src="divider.svg" width="100%" height="2" alt="">
