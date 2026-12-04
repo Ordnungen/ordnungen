@@ -1,10 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=E57240&height=130&section=header&text=System%20Analyst&fontSize=36&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Requirements%20%E2%86%92%20Specifications%20%C2%B7%20Integrations%20%C2%B7%20Data%20%C2%B7%20AI&descSize=14&descAlignY=60" width="100%" alt="System Analyst" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=E57240&height=140&section=header&text=System%20Analyst&fontSize=36&fontColor=ffffff&animation=fadeIn&fontAlignY=42&desc=Requirements%20%E2%86%92%20Specifications%20%C2%B7%20Integrations%20%C2%B7%20Data%20%C2%B7%20AI&descSize=14&descAlignY=64" width="100%" alt="System Analyst" />
 
 <br/>
-
-**Turning messy requirements into clear specs, reliable integrations and useful data.**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-ordnung-E57240?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ordnung)
 ![RU](https://img.shields.io/badge/RU-native-252525?style=for-the-badge)
@@ -12,49 +10,35 @@
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=E57240&height=3&section=footer" width="100%" alt="">
-
-<div align="center">
-
-<h3>Focus</h3>
-
-![Requirements](https://img.shields.io/badge/Requirements-E57240?style=flat-square)
-![Specifications](https://img.shields.io/badge/Specifications-E57240?style=flat-square)
-![Integrations](https://img.shields.io/badge/Integrations-E57240?style=flat-square)
-![Data](https://img.shields.io/badge/Data-E57240?style=flat-square)
-![AI](https://img.shields.io/badge/AI-E57240?style=flat-square)
-
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=E57240&height=3&section=footer" width="100%" alt="">
+<img src="https://capsule-render.vercel.app/api?type=rect&color=E57240&height=2&section=footer" width="100%" alt="">
 
 <h3 align="center">What I do</h3>
 
-- **Analysis and specifications.** Requirements elicitation and agreement with stakeholders, acceptance criteria, traceability. Technical specs for developers, BPMN and UML models, data schemas, user guides.
+- **Analysis & specifications.** Requirements elicitation and agreement with stakeholders, acceptance criteria, traceability. Technical specs for developers, BPMN and UML models, data schemas, user guides.
 - **Integrations.** Synchronous and asynchronous interfaces, API contracts, data exchange formats, error handling and retry scenarios.
 - **Data.** Stored procedures, query tracing and optimisation, ETL, dashboards and exploratory analysis.
-- **AI and automation.** AI agents and LLM-based workflows, prompt engineering, automation of routine operations.
+- **AI & automation.** AI agents and LLM-based workflows, prompt engineering, automation of routine operations.
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=E57240&height=3&section=footer" width="100%" alt="">
+<img src="https://capsule-render.vercel.app/api?type=rect&color=E57240&height=2&section=footer" width="100%" alt="">
 
 <h3 align="center">How I work</h3>
 
-- Start from the problem, not the solution.
-- Write requirements that can be tested.
-- Describe failure paths as carefully as the happy path.
-- Keep documentation short, current and useful to its reader.
+- **Problem first.** Start from the problem, not the solution.
+- **Testable specs.** Write requirements that can be tested.
+- **Failure paths.** Describe failure paths as carefully as the happy path.
+- **Living docs.** Keep documentation short, current and useful to its reader.
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=E57240&height=3&section=footer" width="100%" alt="">
+<img src="https://capsule-render.vercel.app/api?type=rect&color=E57240&height=2&section=footer" width="100%" alt="">
 
 <div align="center">
 
-<h3>Stack</h3>
+<h3 align="center">Stack</h3>
 
 <table>
   <tr>
     <td><b>Analysis</b></td>
     <td>
-      <img src="https://img.shields.io/badge/System_Analysis-252525?style=flat-square" alt="System Analysis">
+      <img src="https://img.shields.io/badge/System_Analysis-E57240?style=flat-square" alt="System Analysis">
       <img src="https://img.shields.io/badge/Requirements_Analysis-252525?style=flat-square" alt="Requirements Analysis">
       <img src="https://img.shields.io/badge/UML-252525?style=flat-square" alt="UML">
       <img src="https://img.shields.io/badge/BPMN-252525?style=flat-square" alt="BPMN">
@@ -64,7 +48,7 @@
   <tr>
     <td><b>Integrations</b></td>
     <td>
-      <img src="https://img.shields.io/badge/REST-252525?style=flat-square" alt="REST">
+      <img src="https://img.shields.io/badge/REST-E57240?style=flat-square" alt="REST">
       <img src="https://img.shields.io/badge/SOAP-252525?style=flat-square" alt="SOAP">
       <img src="https://img.shields.io/badge/Swagger-252525?style=flat-square&logo=swagger&logoColor=white" alt="Swagger">
       <img src="https://img.shields.io/badge/RabbitMQ-252525?style=flat-square&logo=rabbitmq&logoColor=white" alt="RabbitMQ">
@@ -75,7 +59,7 @@
   <tr>
     <td><b>Data</b></td>
     <td>
-      <img src="https://img.shields.io/badge/SQL-252525?style=flat-square" alt="SQL">
+      <img src="https://img.shields.io/badge/SQL-E57240?style=flat-square" alt="SQL">
       <img src="https://img.shields.io/badge/T--SQL-252525?style=flat-square&logo=microsoftsqlserver&logoColor=white" alt="Transact-SQL">
       <img src="https://img.shields.io/badge/MS_SQL-252525?style=flat-square&logo=microsoftsqlserver&logoColor=white" alt="MS SQL">
       <img src="https://img.shields.io/badge/PostgreSQL-252525?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL">
@@ -89,8 +73,8 @@
   <tr>
     <td><b>AI</b></td>
     <td>
+      <img src="https://img.shields.io/badge/AI_Agents-E57240?style=flat-square" alt="AI Agents">
       <img src="https://img.shields.io/badge/Prompt_Engineering-252525?style=flat-square" alt="Prompt Engineering">
-      <img src="https://img.shields.io/badge/AI_Agents-252525?style=flat-square" alt="AI Agents">
       <img src="https://img.shields.io/badge/RAG-252525?style=flat-square" alt="RAG">
       <img src="https://img.shields.io/badge/MCP-252525?style=flat-square" alt="MCP">
       <img src="https://img.shields.io/badge/OpenCode-252525?style=flat-square" alt="OpenCode">
@@ -100,7 +84,7 @@
   <tr>
     <td><b>Tools</b></td>
     <td>
-      <img src="https://img.shields.io/badge/Git-252525?style=flat-square&logo=git&logoColor=white" alt="Git">
+      <img src="https://img.shields.io/badge/Git-E57240?style=flat-square&logo=git&logoColor=white" alt="Git">
       <img src="https://img.shields.io/badge/Docker-252525?style=flat-square&logo=docker&logoColor=white" alt="Docker">
       <img src="https://img.shields.io/badge/Jira-252525?style=flat-square&logo=jira&logoColor=white" alt="Jira">
       <img src="https://img.shields.io/badge/Confluence-252525?style=flat-square&logo=confluence&logoColor=white" alt="Confluence">
@@ -111,5 +95,5 @@
 </div>
 
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=E57240&height=70&section=footer" width="100%" alt="footer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=E57240&height=90&section=footer" width="100%" alt="footer" />
 </div>
