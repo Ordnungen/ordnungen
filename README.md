@@ -4,8 +4,6 @@
 
 <br/>
 
-**Turning messy requirements into clear specs, reliable integrations and useful data.**
-
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-ordnung-E57240?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ordnung)
 ![RU](https://img.shields.io/badge/RU-native-252525?style=for-the-badge)
 ![EN](https://img.shields.io/badge/EN-working-252525?style=for-the-badge)
