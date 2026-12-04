@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=E57240&height=140&section=header&text=System%20Analyst&fontSize=36&fontColor=ffffff&animation=fadeIn&fontAlignY=42&desc=Requirements%20%E2%86%92%20Specifications%20%C2%B7%20Integrations%20%C2%B7%20Data%20%C2%B7%20AI&descSize=14&descAlignY=64" width="100%" alt="System Analyst" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:F08A5D,50:E57240,100:B8481F&height=170&section=header&text=System%20Analyst&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Requirements%20%E2%86%92%20Specifications%20%C2%B7%20Integrations%20%C2%B7%20Data%20%C2%B7%20AI&descSize=14&descAlignY=58" width="100%" alt="System Analyst" />
 
 <br/>
 
@@ -10,7 +10,7 @@
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=E57240&height=2&section=footer" width="100%" alt="">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:F08A5D,100:B8481F&height=40&section=footer&reversal=true" width="100%" alt="">
 
 <h3 align="center">What I do</h3>
 
@@ -19,7 +19,7 @@
 - **Data.** Stored procedures, query tracing and optimisation, ETL, dashboards and exploratory analysis.
 - **AI & automation.** AI agents and LLM-based workflows, prompt engineering, automation of routine operations.
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=E57240&height=2&section=footer" width="100%" alt="">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:F08A5D,100:B8481F&height=40&section=footer&reversal=true" width="100%" alt="">
 
 <h3 align="center">How I work</h3>
 
@@ -28,11 +28,11 @@
 - **Failure paths.** Describe failure paths as carefully as the happy path.
 - **Living docs.** Keep documentation short, current and useful to its reader.
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=E57240&height=2&section=footer" width="100%" alt="">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:F08A5D,100:B8481F&height=40&section=footer&reversal=true" width="100%" alt="">
 
 <div align="center">
 
-<h3 align="center">Stack</h3>
+<h3>Stack</h3>
 
 <table>
   <tr>
@@ -94,6 +94,4 @@
 
 </div>
 
-<div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=E57240&height=90&section=footer" width="100%" alt="footer" />
-</div>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:B8481F,50:E57240,100:F08A5D&height=110&section=footer" width="100%" alt="">
