@@ -5,8 +5,6 @@
   <img src="https://img.shields.io/badge/Languages-RU_native_%C2%B7_EN_working-252525?style=flat-square" alt="Languages">
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=E57240&height=3&section=footer" width="100%" alt="">
-
 ### What I do
 
 - **Analysis and specifications.** Requirements elicitation and agreement with stakeholders, acceptance criteria, traceability. Technical specs for developers, BPMN and UML models, data schemas, user guides.
