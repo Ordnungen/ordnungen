@@ -9,10 +9,6 @@
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=E57240&height=3&section=footer" width="100%" alt="">
 
-I work between business and development: I turn vague requests into clear specifications, describe how systems talk to each other, and make sure the team builds exactly what was agreed.
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=E57240&height=3&section=footer" width="100%" alt="">
-
 ### What I do
 
 - **Analysis and specifications.** Requirements elicitation and agreement with stakeholders, acceptance criteria, traceability. Technical specs for developers, BPMN and UML models, data schemas, user guides.
