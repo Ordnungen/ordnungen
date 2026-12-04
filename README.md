@@ -1,69 +1,63 @@
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=22&pause=1200&color=E57240&center=true&vCenter=true&width=640&lines=System+Analyst;Requirements+%E2%86%92+Specifications;Integrations+%C2%B7+Data+%C2%B7+AI;Turning+requests+into+tasks+a+team+can+build" alt="System Analyst" />
+</p>
 
-<div align="center">
+<p align="center">
+  <a href="https://www.linkedin.com/in/ordnung"><img src="https://img.shields.io/badge/LinkedIn-ordnung-E57240?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <img src="https://img.shields.io/badge/Role-System_Analyst-252525?style=flat-square" alt="Role">
+  <img src="https://img.shields.io/badge/Languages-RU_native_·_EN_working-252525?style=flat-square" alt="Languages">
+</p>
 
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=23&duration=2800&pause=1100&color=E57240&center=true&vCenter=true&width=720&height=42&lines=System+Analyst;Requirements+%E2%86%92+Specifications;Systems+%C2%B7+Integrations+%C2%B7+Data;Turning+business+needs+into+technical+solutions" alt="System Analyst">
+I work between business and development: I turn vague requests into clear specifications, describe how systems talk to each other, and make sure the team builds exactly what was agreed.
 
-  <p>
-    <a href="https://www.linkedin.com/in/ordnung">
-      <img src="https://img.shields.io/badge/LinkedIn-ordnung-E57240?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn">
-    </a>
-    <img src="https://img.shields.io/badge/System-Analysis-303030?style=flat-square" alt="System Analysis">
-    <img src="https://img.shields.io/badge/Focus-Engineering-303030?style=flat-square" alt="Engineering">
-  </p>
+## What I do
 
-</div>
+- **Requirements.** Elicitation, analysis and agreement with stakeholders; functional and non-functional requirements, acceptance criteria, traceability.
+- **Integrations.** REST and SOAP interfaces, OpenAPI contracts, data exchange formats, error handling and retry scenarios.
+- **Specifications.** Technical specs for developers, BPMN and UML models, data schemas, user guides.
+- **Data.** SQL and stored procedures (T-SQL, PL/pgSQL), query tracing and optimisation, ETL, exploratory analysis.
+- **AI and automation.** LLM integration, prompt engineering, automation of routine operations.
 
----
+## How I work
 
-## Profile
+- Start from the problem, not the solution.
+- Write requirements that can be tested.
+- Describe failure paths as carefully as the happy path.
+- Keep documentation short, current and useful to its reader.
 
-System Analyst focused on translating business requirements into technical solutions.
+## Stack
 
-I work across the full requirements lifecycle: from stakeholder communication and analysis to system design, technical specifications, development support and acceptance testing.
+**Methods and standards**
 
-My approach combines structured thinking, attention to detail and an understanding of how software systems interact.
+![BPMN](https://img.shields.io/badge/MODEL-BPMN-252525?style=flat-square&labelColor=E57240)
+![UML](https://img.shields.io/badge/MODEL-UML-252525?style=flat-square&labelColor=E57240)
+![REST](https://img.shields.io/badge/API-REST-252525?style=flat-square&labelColor=E57240)
+![SOAP](https://img.shields.io/badge/API-SOAP-252525?style=flat-square&labelColor=E57240)
+![OpenAPI](https://img.shields.io/badge/API-OpenAPI-252525?style=flat-square&labelColor=E57240&logo=openapiinitiative&logoColor=white)
+![ETL](https://img.shields.io/badge/DATA-ETL-252525?style=flat-square&labelColor=E57240)
 
-## Expertise
+**Languages and databases**
 
-- **Requirements Engineering** — Elicitation, analysis, decomposition, prioritisation and validation of functional and non-functional requirements.
-- **System Integration** — REST and SOAP interfaces, API contracts, data exchange formats, integration scenarios and error handling.
-- **Technical Specifications** — Detailed requirements, UML diagrams, data models, interface descriptions and documentation for development teams.
-- **Data Analysis** — SQL, stored procedures, query execution analysis, optimisation, ETL processes and data validation.
-- **AI & Automation** — LLMs, prompt engineering and automation of repetitive workflows.
+![Python](https://img.shields.io/badge/Python-252525?style=flat-square&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-252525?style=flat-square&logo=typescript&logoColor=white)
+![Go](https://img.shields.io/badge/Go-252525?style=flat-square&logo=go&logoColor=white)
+![Java](https://img.shields.io/badge/Java-252525?style=flat-square&logo=openjdk&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-252525?style=flat-square&logo=postgresql&logoColor=white)
+![T-SQL](https://img.shields.io/badge/T--SQL-252525?style=flat-square&logo=microsoftsqlserver&logoColor=white)
 
-## Technology
+**Tools**
 
-**Languages & Databases**
+![Postman](https://img.shields.io/badge/Postman-252525?style=flat-square&logo=postman&logoColor=white)
+![Jira](https://img.shields.io/badge/Jira-252525?style=flat-square&logo=jira&logoColor=white)
+![Confluence](https://img.shields.io/badge/Confluence-252525?style=flat-square&logo=confluence&logoColor=white)
+![Git](https://img.shields.io/badge/Git-252525?style=flat-square&logo=git&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-252525?style=flat-square&logo=docker&logoColor=white)
+![draw.io](https://img.shields.io/badge/draw.io-252525?style=flat-square&logo=diagramsdotnet&logoColor=white)
 
-![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![T-SQL](https://img.shields.io/badge/T--SQL-CC2927?style=flat-square)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+## Selected work
 
-**Architecture & Modelling**
+- *Coming soon: OpenAPI spec example, SQL query-plan analysis, BPMN process model.*
 
-![REST](https://img.shields.io/badge/REST-555555?style=flat-square)
-![SOAP](https://img.shields.io/badge/SOAP-555555?style=flat-square)
-![OpenAPI](https://img.shields.io/badge/OpenAPI-6BA539?style=flat-square&logo=openapiinitiative&logoColor=white)
-![BPMN](https://img.shields.io/badge/BPMN-555555?style=flat-square)
-![UML](https://img.shields.io/badge/UML-555555?style=flat-square)
+## Contact
 
-**Tools & Workflow**
-
-![Jira](https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white)
-![Confluence](https://img.shields.io/badge/Confluence-172B4D?style=flat-square&logo=confluence&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
-
-## Languages
-
-- Russian — Native
-- English — Working proficiency
-
----
-
-<div align="center">
-  <sub>ORDNUNG · SYSTEM ANALYSIS · ENGINEERING</sub>
-</div>
+[LinkedIn](https://www.linkedin.com/in/ordnung)
