@@ -1,30 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="700" height="60" viewBox="0 0 700 60">
-  <style>
-    text {
-      font-family: 'JetBrains Mono', 'SF Mono', Consolas, monospace;
-      font-size: 22px;
-      font-weight: 500;
-      fill: #E57240;
-      text-anchor: middle;
-      opacity: 0;
-      animation: cycle 12s infinite;
-    }
-    .t2 { animation-delay: 3s; }
-    .t3 { animation-delay: 6s; }
-    .t4 { animation-delay: 9s; }
-    @keyframes cycle {
-      0%   { opacity: 0; transform: translateY(8px); }
-      4%   { opacity: 1; transform: translateY(0); }
-      21%  { opacity: 1; transform: translateY(0); }
-      25%  { opacity: 0; transform: translateY(-8px); }
-      100% { opacity: 0; transform: translateY(-8px); }
-    }
-  </style>
-  <text class="t1" x="350" y="38">System Analyst</text>
-  <text class="t2" x="350" y="38">Requirements → Specifications</text>
-  <text class="t3" x="350" y="38">Integrations · Data · AI</text>
-  <text class="t4" x="350" y="38">Turning requests into tasks a team can build</text>
-</svg>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/ordnung/ordnung/main/header.svg" width="700" alt="System Analyst" />
+</p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/ordnung"><img src="https://img.shields.io/badge/LinkedIn-ordnung-E57240?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
