@@ -1,9 +1,5 @@
 <p align="center">
-  <a href="https://raw.githubusercontent.com/Ordnungen/ordnungen/194bcea73df266d0c83ce752e46eaa95284ca49f/profile.svg" target="_blank">
-    <img
-      src="https://raw.githubusercontent.com/Ordnungen/ordnungen/194bcea73df266d0c83ce752e46eaa95284ca49f/profile.svg"
-      width="100%"
-      alt="System Analyst. Requirements, specifications, integrations, data, AI."
-    />
+  <a href="https://www.linkedin.com/in/ordnung">
+    <img src="https://raw.githubusercontent.com/Ordnungen/ordnungen/194bcea73df266d0c83ce752e46eaa95284ca49f/profile.svg" width="100%" alt="System Analyst. Requirements, specifications, integrations, data, AI. Stack: System Analysis, Requirements Analysis, UML, BPMN, REST, SOAP, Swagger, RabbitMQ, Kafka, SQL, T-SQL, MS SQL, PostgreSQL, ETL, Python, Tableau, Power BI, Grafana, Prompt Engineering, AI Agents, RAG, MCP, n8n, OpenCode, Git, Docker, Jira, Confluence, Postman, Figma. Languages: Russian (native), English (working)." />
   </a>
 </p>
