@@ -7,11 +7,11 @@
   <img src="https://img.shields.io/badge/Languages-RU_native_%C2%B7_EN_working-252525?style=flat-square" alt="Languages">
 </p>
 
-<img src="divider.svg" width="100%" height="2" alt="">
+<img src="https://capsule-render.vercel.app/api?type=rect&color=E57240&height=3&section=footer" width="100%" alt="">
 
 I work between business and development: I turn vague requests into clear specifications, describe how systems talk to each other, and make sure the team builds exactly what was agreed.
 
-<img src="divider.svg" width="100%" height="2" alt="">
+<img src="https://capsule-render.vercel.app/api?type=rect&color=E57240&height=3&section=footer" width="100%" alt="">
 
 ### What I do
 
@@ -20,7 +20,7 @@ I work between business and development: I turn vague requests into clear specif
 - **Data.** Stored procedures, query tracing and optimisation, ETL, dashboards and exploratory analysis.
 - **AI and automation.** AI agents and LLM-based workflows, prompt engineering, automation of routine operations.
 
-<img src="divider.svg" width="100%" height="2" alt="">
+<img src="https://capsule-render.vercel.app/api?type=rect&color=E57240&height=3&section=footer" width="100%" alt="">
 
 ### How I work
 
@@ -29,7 +29,7 @@ I work between business and development: I turn vague requests into clear specif
 - Describe failure paths as carefully as the happy path.
 - Keep documentation short, current and useful to its reader.
 
-<img src="divider.svg" width="100%" height="2" alt="">
+<img src="https://capsule-render.vercel.app/api?type=rect&color=E57240&height=3&section=footer" width="100%" alt="">
 
 ### Stack
 
@@ -91,4 +91,4 @@ I work between business and development: I turn vague requests into clear specif
   </tr>
 </table>
 
-<img src="divider.svg" width="100%" height="2" alt="">
+<img src="https://capsule-render.vercel.app/api?type=rect&color=E57240&height=3&section=footer" width="100%" alt="">
