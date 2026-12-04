@@ -12,20 +12,6 @@
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=E57240&height=3&section=footer" width="100%" alt="">
 
-<div align="center">
-
-<h3>Focus</h3>
-
-![Requirements](https://img.shields.io/badge/Requirements-E57240?style=flat-square)
-![Specifications](https://img.shields.io/badge/Specifications-E57240?style=flat-square)
-![Integrations](https://img.shields.io/badge/Integrations-E57240?style=flat-square)
-![Data](https://img.shields.io/badge/Data-E57240?style=flat-square)
-![AI](https://img.shields.io/badge/AI-E57240?style=flat-square)
-
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=E57240&height=3&section=footer" width="100%" alt="">
-
 <h3 align="center">What I do</h3>
 
 - **Analysis and specifications.** Requirements elicitation and agreement with stakeholders, acceptance criteria, traceability. Technical specs for developers, BPMN and UML models, data schemas, user guides.
