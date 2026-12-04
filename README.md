@@ -82,3 +82,5 @@ I work between business and development: I turn vague requests into clear specif
     </td>
   </tr>
 </table>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=E57240&height=3&section=footer" width="100%" alt="">
