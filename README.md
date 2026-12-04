@@ -1,22 +1,22 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=E57240&height=180&section=header&text=System%20Analyst&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=40&desc=Requirements%20%E2%86%92%20Specifications%20%C2%B7%20Integrations%20%C2%B7%20Data%20%C2%B7%20AI&descSize=14&descAlignY=63" width="100%" alt="System Analyst" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=E57240&height=130&section=header&text=System%20Analyst&fontSize=36&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Requirements%20%E2%86%92%20Specifications%20%C2%B7%20Integrations%20%C2%B7%20Data%20%C2%B7%20AI&descSize=14&descAlignY=60" width="100%" alt="System Analyst" />
 
 <br/>
 
 **Turning messy requirements into clear specs, reliable integrations and useful data.**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-ordnung-E57240?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ordnung)
-![RU](https://img.shields.io/badge/RU-native-57606a?style=for-the-badge)
-![EN](https://img.shields.io/badge/EN-working-57606a?style=for-the-badge)
+![RU](https://img.shields.io/badge/RU-native-252525?style=for-the-badge)
+![EN](https://img.shields.io/badge/EN-working-252525?style=for-the-badge)
 
 </div>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=E57240&height=3&section=footer" width="100%" alt="">
 
 <div align="center">
 
-### 🧭 Focus
+<h3>Focus</h3>
 
 ![Requirements](https://img.shields.io/badge/Requirements-E57240?style=flat-square)
 ![Specifications](https://img.shields.io/badge/Specifications-E57240?style=flat-square)
@@ -26,29 +26,9 @@
 
 </div>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=E57240&height=3&section=footer" width="100%" alt="">
 
-<div align="center">
-
-### 🛠 Toolkit
-
-![Jira](https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white)
-![Confluence](https://img.shields.io/badge/Confluence-172B4D?style=flat-square&logo=confluence&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-57606a?style=flat-square&logo=postgresql&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
-![REST](https://img.shields.io/badge/REST%20API-57606a?style=flat-square&logo=swagger&logoColor=white)
-![UML](https://img.shields.io/badge/UML%20%2F%20BPMN-57606a?style=flat-square&logo=diagramsdotnet&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-
-</div>
-
----
-
-<div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=E57240&height=90&section=footer" width="100%" alt="footer"/>
-</div>
-
-### What I do
+<h3 align="center">What I do</h3>
 
 - **Analysis and specifications.** Requirements elicitation and agreement with stakeholders, acceptance criteria, traceability. Technical specs for developers, BPMN and UML models, data schemas, user guides.
 - **Integrations.** Synchronous and asynchronous interfaces, API contracts, data exchange formats, error handling and retry scenarios.
@@ -57,7 +37,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=E57240&height=3&section=footer" width="100%" alt="">
 
-### How I work
+<h3 align="center">How I work</h3>
 
 - Start from the problem, not the solution.
 - Write requirements that can be tested.
@@ -66,7 +46,9 @@
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=E57240&height=3&section=footer" width="100%" alt="">
 
-### Stack
+<div align="center">
+
+<h3>Stack</h3>
 
 <table>
   <tr>
@@ -126,4 +108,8 @@
   </tr>
 </table>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=E57240&height=3&section=footer" width="100%" alt="">
+</div>
+
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=E57240&height=70&section=footer" width="100%" alt="footer" />
+</div>
