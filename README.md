@@ -1,7 +1,4 @@
-<p align="center">
-  <a href="https://www.linkedin.com/in/ordnung"><img src="https://img.shields.io/badge/LinkedIn-ordnung-E57240?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <img src="https://img.shields.io/badge/Languages-RU_native_%C2%B7_EN_working-252525?style=flat-square" alt="Languages">
-</p>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=E57240&height=130&section=header&text=System+Analyst&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=40&desc=Requirements+%E2%86%92+Specifications+%C2%B7+Integrations+%C2%B7+Data+%C2%B7+AI&descSize=15&descAlignY=66" width="100%" alt="System Analyst">
 
 <p align="center">
   <a href="https://www.linkedin.com/in/ordnung"><img src="https://img.shields.io/badge/LinkedIn-ordnung-E57240?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
